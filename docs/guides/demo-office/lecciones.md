@@ -54,9 +54,10 @@ y llegan aquí por pull request.
 - **Un contrato activado no se puede borrar ni cambiar de estado**, y sus `ContractItemPrice`
   tampoco se pueden borrar. El reinicio debe archivarlo (renombrar, quitar vínculos) en lugar de
   borrarlo.
-- **Las cotizaciones solo aplican precios de contrato a través de `PricingContractId`.** Para que
-  un contrato de ensayo deje de aplicar, basta con que la cuenta vuelva a apuntar al contrato
-  vigente.
+- **Las cotizaciones solo aplican precios de contrato a través de `Quote.PricingContractId`.** Un
+  contrato de ensayo deja de aplicar en cuanto las cotizaciones nuevas no lo referencian. Si la
+  demo rellena ese campo desde el contrato vigente de la cuenta (con un flow propio), el reinicio
+  solo tiene que devolver la cuenta a ese contrato.
 
 ## LWC y agentes
 

@@ -102,8 +102,10 @@ La mañana de la presentación, desde el repositorio de la demo:
 
 ## Límites conocidos
 
-- **Anidamiento:** un subagente lanzado por otro no puede lanzar más. El director puede repartir,
-  pero los especialistas no delegan; por eso las peticiones entre ellos pasan por el director.
+- **Anidamiento:** el agente principal y sus subagentes directos pueden lanzar subagentes; los
+  lanzados por un subagente, no. Con la cadena agente principal → director → especialistas, el
+  director reparte pero los especialistas no delegan; por eso las peticiones entre ellos pasan
+  por el director.
 - **Web:** Cursor no permite quitar la web a un solo subagente. `investigador-cliente` es de solo
   lectura (no escribe ni ejecuta lo que traiga de internet), y la prohibición de web al resto es una
   regla del protocolo, no un bloqueo técnico.

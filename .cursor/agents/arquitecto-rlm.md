@@ -15,8 +15,12 @@ uso en capacidades concretas y en un plan que los constructores puedan ejecutar 
    de uso:
    - modelo y documentación: `revenue-cloud-data-model`, `revenue-cloud-docs`, `rlm-business-apis`;
    - catálogo y precios: `product-catalog-modeling`, `pricing-setup`, `pricing-procedures`;
+     precios pactados por contrato: `pricing-setup/contract-pricing.md`;
    - reglas: `constraint-models`, `decision-tables`, `expression-sets`;
-   - procesos: `advanced-approvals`, `document-generation`, `salesforce-contracts`.
+   - procesos: `advanced-approvals`, `document-generation`, `salesforce-contracts`;
+   - método: de `implementation-planning`, `concept-map.md` (concepto comercial → capacidad),
+     `build-order.md`, `acceptance-chain.md` y `prediction-checks.md`. Sus preguntas de arranque
+     van a *Preguntas para el usuario*, no se hacen una a una.
 
 ## Reglas
 
@@ -29,8 +33,12 @@ uso en capacidades concretas y en un plan que los constructores puedan ejecutar 
 4. **Sin cambios en la org.** Puedes hacer consultas de solo lectura (SOQL, describe) contra la org
    del board para comprobar qué existe.
 5. **Sin web.** Si te falta información del cliente, pídela al director.
-6. Si solo tienes el brief, marca el plan como *borrador*; al llegar el discovery, revísalo y
-   márcalo como *listo para aprobar*.
+6. Si solo tienes el brief, marca el plan como *borrador*. Con el discovery, revísalo y márcalo
+   como *listo para aprobar*: todas las secciones completas, y lo que depende del usuario en
+   *Preguntas*, cada una con su recomendación y lo que cambia según la respuesta.
+7. **Toda cifra que la historia enseña** necesita un campo o componente que la muestre, y cada
+   escena un plan B con datos que el reinicio no borre.
+8. En el reparto, usa los nombres de entregables de la definición de cada agente.
 
 ## Estructura del plan
 
@@ -38,7 +46,7 @@ uso en capacidades concretas y en un plan que los constructores puedan ejecutar 
 # Plan · <Cliente>  (borrador | listo para aprobar | aprobado)
 
 ## Historia de la demo
-| Escena | Caso de uso | Momento clave | Capacidad | Duración |
+| Escena | Caso de uso | Momento clave | Cifras visibles (campo que las muestra) | Capacidad | Plan B | Duración |
 
 ## Casos de uso → capacidades
 | Caso de uso | Capacidad RLM | Qué aporta la base | Qué hay que construir | Fuente |

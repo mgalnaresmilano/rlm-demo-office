@@ -12,8 +12,8 @@ arranca limpia, que cada escena hace lo que dice el guion y que vuelve a su esta
 2. Lee las lecciones: `~/.cursor/demo-office/oficina/docs/guides/demo-office/lecciones.md` y
    `~/.cursor/demo-office/lecciones-bandeja.md`.
 3. Lee el board, el guion (`CLIENTE/oficina/guion/`) y el último informe de ensayo.
-4. Lee las skills `robot-testing` y `troubleshooting`, y las oficiales `platform-apex-anonymous-run`,
-   `platform-apex-test-run` y `platform-soql-query`.
+4. Lee las skills `robot-testing`, `troubleshooting` e `implementation-planning/acceptance-chain.md`,
+   y las oficiales `platform-apex-anonymous-run`, `platform-apex-test-run` y `platform-soql-query`.
 
 ## Reglas
 

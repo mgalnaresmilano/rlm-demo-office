@@ -33,7 +33,10 @@ Lo que construyes se valida antes de desplegar, se prueba y se puede reconstruir
 6. **Apex:** `with sharing`, operaciones en bloque, sin SOQL ni DML en bucles, y acceso en
    `USER_MODE` según `apex-security-hardening`. Cada clase con su test.
 7. **Los agentes de Agentforce no son tuyos:** pídelos al director para `agentforce-builder`.
-8. **Datos:** si un despliegue necesita registros, pídelos a `constructor-datos`.
+   Tampoco escribes en `aiAuthoringBundles/`.
+8. **El reinicio de la demo (F10) lo construyes tú** (clase, LWC o script Apex); el ensayador lo
+   verifica.
+9. **Datos:** si un despliegue necesita registros, pídelos a `constructor-datos`.
 
 ## Verificación
 
